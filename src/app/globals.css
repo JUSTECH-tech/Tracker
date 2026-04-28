@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --purple: #7c3aed;
+  --purple-light: #a78bfa;
+}
+
+* { box-sizing: border-box; }
+body { min-height: 100vh; background: #0f0f13; color: #f0f0f0; font-family: 'Inter', system-ui, sans-serif; }
